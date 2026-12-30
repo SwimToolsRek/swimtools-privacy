@@ -6,7 +6,7 @@ Política de Privacidad de SWIMTOOLS Última actualización: 24 de diciembre de 
 
 En SWIMTOOLS respetamos tu privacidad y protegemos tus datos personales. Esta política explica qué información recopilamos, cómo la usamos y cómo puedes eliminar tu cuenta.
 
-1. Responsable del tratamiento Titular: [TU NOMBRE / TITULAR] Correo de contacto: soporte.swimtools@gmail.com
+1. Responsable del tratamiento Titular: Iker Ruiz Correo de contacto: soporte.swimtools@gmail.com
 
 2. Datos que recopilamos Según cómo utilices la aplicación (cuenta registrada o modo invitado), podemos tratar:
 
@@ -59,7 +59,7 @@ SWIMTOOLS Privacy Policy Last updated: December 24, 2026
 
 At SWIMTOOLS, we respect your privacy and protect your personal data. This policy explains what information we collect, how we use it, and how you can delete your account.
 
-1. Data Controller Owner: [YOUR NAME / ENTITY] Contact email: soporte.swimtools@gmail.com
+1. Data Controller Owner: Iker Ruiz Contact email: soporte.swimtools@gmail.com
 
 2. Data We Collect Depending on how you use the app (registered account or guest mode), we may process:
 
